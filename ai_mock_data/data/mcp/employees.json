@@ -1,0 +1,202 @@
+[
+  {
+    "id": "EMP-001",
+    "name": "Amara Quill",
+    "role": "Chief Technology Officer",
+    "department": "infrastructure",
+    "email": "amara.quill@zentara.example",
+    "manager_id": null
+  },
+  {
+    "id": "EMP-002",
+    "name": "Devan Roswell",
+    "role": "Head of Payments Engineering",
+    "department": "payments",
+    "email": "devan.roswell@zentara.example",
+    "manager_id": "EMP-001"
+  },
+  {
+    "id": "EMP-003",
+    "name": "Priyanka Vell",
+    "role": "Head of Cards",
+    "department": "cards",
+    "email": "priyanka.vell@zentara.example",
+    "manager_id": "EMP-001"
+  },
+  {
+    "id": "EMP-004",
+    "name": "Tomas Ebring",
+    "role": "Head of Digital Banking",
+    "department": "digital_banking",
+    "email": "tomas.ebring@zentara.example",
+    "manager_id": "EMP-001"
+  },
+  {
+    "id": "EMP-005",
+    "name": "Leila Marrant",
+    "role": "Chief Information Security Officer",
+    "department": "security",
+    "email": "leila.marrant@zentara.example",
+    "manager_id": "EMP-001"
+  },
+  {
+    "id": "EMP-006",
+    "name": "Rohan Askey",
+    "role": "Head of Infrastructure",
+    "department": "infrastructure",
+    "email": "rohan.askey@zentara.example",
+    "manager_id": "EMP-001"
+  },
+  {
+    "id": "EMP-007",
+    "name": "Grace Olumide-Tarn",
+    "role": "Head of Operations",
+    "department": "operations",
+    "email": "grace.olumide-tarn@zentara.example",
+    "manager_id": "EMP-001"
+  },
+  {
+    "id": "EMP-008",
+    "name": "Helen Vasquorin",
+    "role": "Head of HR",
+    "department": "hr",
+    "email": "helen.vasquorin@zentara.example",
+    "manager_id": "EMP-001"
+  },
+  {
+    "id": "EMP-009",
+    "name": "Nuwan Ferelith",
+    "role": "Payments SRE Lead",
+    "department": "payments",
+    "email": "nuwan.ferelith@zentara.example",
+    "manager_id": "EMP-002"
+  },
+  {
+    "id": "EMP-010",
+    "name": "Sofia Brannick",
+    "role": "Senior Payments Engineer",
+    "department": "payments",
+    "email": "sofia.brannick@zentara.example",
+    "manager_id": "EMP-002"
+  },
+  {
+    "id": "EMP-011",
+    "name": "Kenji Marlowe",
+    "role": "Payments Engineer",
+    "department": "payments",
+    "email": "kenji.marlowe@zentara.example",
+    "manager_id": "EMP-009"
+  },
+  {
+    "id": "EMP-012",
+    "name": "Isha Pellow",
+    "role": "Integration Engineer",
+    "department": "payments",
+    "email": "isha.pellow@zentara.example",
+    "manager_id": "EMP-010"
+  },
+  {
+    "id": "EMP-013",
+    "name": "Marcus Dellow",
+    "role": "Cards Platform Lead",
+    "department": "cards",
+    "email": "marcus.dellow@zentara.example",
+    "manager_id": "EMP-003"
+  },
+  {
+    "id": "EMP-014",
+    "name": "Yara Fennimore",
+    "role": "Cards Engineer",
+    "department": "cards",
+    "email": "yara.fennimore@zentara.example",
+    "manager_id": "EMP-013"
+  },
+  {
+    "id": "EMP-015",
+    "name": "Oren Castellane",
+    "role": "Mobile Lead",
+    "department": "digital_banking",
+    "email": "oren.castellane@zentara.example",
+    "manager_id": "EMP-004"
+  },
+  {
+    "id": "EMP-016",
+    "name": "Mei Thornquist",
+    "role": "Digital Engineer",
+    "department": "digital_banking",
+    "email": "mei.thornquist@zentara.example",
+    "manager_id": "EMP-015"
+  },
+  {
+    "id": "EMP-017",
+    "name": "Farid Lomax",
+    "role": "Identity and Access Engineer",
+    "department": "security",
+    "email": "farid.lomax@zentara.example",
+    "manager_id": "EMP-005"
+  },
+  {
+    "id": "EMP-018",
+    "name": "Bianca Ostrowe",
+    "role": "Security Analyst",
+    "department": "security",
+    "email": "bianca.ostrowe@zentara.example",
+    "manager_id": "EMP-005"
+  },
+  {
+    "id": "EMP-019",
+    "name": "Samuel Kettering",
+    "role": "Database Administrator Lead",
+    "department": "infrastructure",
+    "email": "samuel.kettering@zentara.example",
+    "manager_id": "EMP-006"
+  },
+  {
+    "id": "EMP-020",
+    "name": "Anouk Delaray",
+    "role": "Network and Edge Engineer",
+    "department": "infrastructure",
+    "email": "anouk.delaray@zentara.example",
+    "manager_id": "EMP-006"
+  },
+  {
+    "id": "EMP-021",
+    "name": "Pavel Rundgren",
+    "role": "Platform Engineer",
+    "department": "infrastructure",
+    "email": "pavel.rundgren@zentara.example",
+    "manager_id": "EMP-006"
+  },
+  {
+    "id": "EMP-022",
+    "name": "Chipo Marwick",
+    "role": "Incident Manager",
+    "department": "operations",
+    "email": "chipo.marwick@zentara.example",
+    "manager_id": "EMP-007"
+  },
+  {
+    "id": "EMP-023",
+    "name": "Declan Ivers",
+    "role": "Operations Analyst",
+    "department": "operations",
+    "email": "declan.ivers@zentara.example",
+    "manager_id": "EMP-022"
+  },
+  {
+    "id": "EMP-024",
+    "name": "Rukmini Solberg",
+    "role": "Customer Operations Lead",
+    "department": "operations",
+    "email": "rukmini.solberg@zentara.example",
+    "manager_id": "EMP-007"
+  },
+  {
+    "id": "EMP-025",
+    "name": "Jonah Pryce",
+    "role": "People Partner",
+    "department": "hr",
+    "email": "jonah.pryce@zentara.example",
+    "manager_id": "EMP-008"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "SVC-01",
+    "name": "Payment Gateway",
+    "owner_employee_id": "EMP-009",
+    "department": "payments",
+    "criticality": "critical",
+    "dependencies": [
+      "SVC-07",
+      "SVC-09",
+      "SVC-06",
+      "SVC-12"
+    ]
+  },
+  {
+    "id": "SVC-02",
+    "name": "Card Authorization Service",
+    "owner_employee_id": "EMP-013",
+    "department": "cards",
+    "criticality": "critical",
+    "dependencies": [
+      "SVC-07",
+      "SVC-09",
+      "SVC-08"
+    ]
+  },
+  {
+    "id": "SVC-03",
+    "name": "Card Management Service",
+    "owner_employee_id": "EMP-014",
+    "department": "cards",
+    "criticality": "high",
+    "dependencies": [
+      "SVC-08",
+      "SVC-10"
+    ]
+  },
+  {
+    "id": "SVC-04",
+    "name": "Transfer Engine",
+    "owner_employee_id": "EMP-010",
+    "department": "payments",
+    "criticality": "critical",
+    "dependencies": [
+      "SVC-07",
+      "SVC-08",
+      "SVC-09"
+    ]
+  },
+  {
+    "id": "SVC-05",
+    "name": "Mobile Banking API",
+    "owner_employee_id": "EMP-015",
+    "department": "digital_banking",
+    "criticality": "high",
+    "dependencies": [
+      "SVC-06",
+      "SVC-01",
+      "SVC-04",
+      "SVC-03",
+      "SVC-10",
+      "SVC-12"
+    ]
+  },
+  {
+    "id": "SVC-06",
+    "name": "Authentication Service",
+    "owner_employee_id": "EMP-017",
+    "department": "security",
+    "criticality": "critical",
+    "dependencies": [
+      "SVC-10"
+    ]
+  },
+  {
+    "id": "SVC-07",
+    "name": "Payments Database Cluster",
+    "owner_employee_id": "EMP-019",
+    "department": "infrastructure",
+    "criticality": "critical",
+    "dependencies": []
+  },
+  {
+    "id": "SVC-08",
+    "name": "Core Ledger Database",
+    "owner_employee_id": "EMP-019",
+    "department": "infrastructure",
+    "criticality": "critical",
+    "dependencies": []
+  },
+  {
+    "id": "SVC-09",
+    "name": "Fraud Screening Engine",
+    "owner_employee_id": "EMP-018",
+    "department": "security",
+    "criticality": "critical",
+    "dependencies": [
+      "SVC-07"
+    ]
+  },
+  {
+    "id": "SVC-10",
+    "name": "Notification Service",
+    "owner_employee_id": "EMP-016",
+    "department": "digital_banking",
+    "criticality": "medium",
+    "dependencies": []
+  },
+  {
+    "id": "SVC-11",
+    "name": "Statement Service",
+    "owner_employee_id": "EMP-023",
+    "department": "operations",
+    "criticality": "medium",
+    "dependencies": [
+      "SVC-08",
+      "SVC-10"
+    ]
+  },
+  {
+    "id": "SVC-12",
+    "name": "Edge Proxy",
+    "owner_employee_id": "EMP-020",
+    "department": "infrastructure",
+    "criticality": "critical",
+    "dependencies": []
+  }
+]

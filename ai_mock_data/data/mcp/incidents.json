@@ -1,0 +1,262 @@
+[
+  {
+    "incident_id": "INC-001",
+    "service_id": "SVC-02",
+    "department": "payments",
+    "date": "2025-02-20",
+    "severity": "SEV2",
+    "duration_minutes": 55,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-002",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-06-18",
+    "severity": "SEV1",
+    "duration_minutes": 93,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-003",
+    "service_id": "SVC-04",
+    "department": "payments",
+    "date": "2026-02-11",
+    "severity": "SEV1",
+    "duration_minutes": 345,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-004",
+    "service_id": "SVC-06",
+    "department": "security",
+    "date": "2026-02-24",
+    "severity": "SEV2",
+    "duration_minutes": 70,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-005",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-01-30",
+    "severity": "SEV3",
+    "duration_minutes": 390,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-006",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-01-14",
+    "severity": "SEV1",
+    "duration_minutes": 47,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-007",
+    "service_id": "SVC-10",
+    "department": "digital_banking",
+    "date": "2026-07-30",
+    "severity": "SEV3",
+    "duration_minutes": 105,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-008",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-07-06",
+    "severity": "SEV2",
+    "duration_minutes": 95,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-009",
+    "service_id": "SVC-02",
+    "department": "payments",
+    "date": "2026-03-27",
+    "severity": "SEV2",
+    "duration_minutes": 76,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-010",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2025-11-28",
+    "severity": "SEV1",
+    "duration_minutes": 48,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-011",
+    "service_id": "SVC-02",
+    "department": "payments",
+    "date": "2026-08-15",
+    "severity": "SEV2",
+    "duration_minutes": 49,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-012",
+    "service_id": "SVC-11",
+    "department": "operations",
+    "date": "2026-03-09",
+    "severity": "SEV3",
+    "duration_minutes": 330,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-013",
+    "service_id": "SVC-04",
+    "department": "payments",
+    "date": "2026-04-05",
+    "severity": "SEV4",
+    "duration_minutes": 100,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-014",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2025-12-01",
+    "severity": "SEV1",
+    "duration_minutes": 68,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-015",
+    "service_id": "SVC-08",
+    "department": "infrastructure",
+    "date": "2026-05-21",
+    "severity": "SEV3",
+    "duration_minutes": 150,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-016",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-08-28",
+    "severity": "SEV2",
+    "duration_minutes": 41,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-017",
+    "service_id": "SVC-04",
+    "department": "payments",
+    "date": "2026-05-02",
+    "severity": "SEV1",
+    "duration_minutes": 145,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-018",
+    "service_id": "SVC-03",
+    "department": "cards",
+    "date": "2026-10-08",
+    "severity": "SEV3",
+    "duration_minutes": 45,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-019",
+    "service_id": "SVC-04",
+    "department": "payments",
+    "date": "2026-09-12",
+    "severity": "SEV1",
+    "duration_minutes": 225,
+    "status": "closed",
+    "access_level": "restricted"
+  },
+  {
+    "incident_id": "INC-020",
+    "service_id": "SVC-09",
+    "department": "payments",
+    "date": "2026-06-29",
+    "severity": "SEV3",
+    "duration_minutes": 120,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-021",
+    "service_id": "SVC-02",
+    "department": "payments",
+    "date": "2026-04-19",
+    "severity": "SEV1",
+    "duration_minutes": 52,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-022",
+    "service_id": "SVC-04",
+    "department": "payments",
+    "date": "2025-06-30",
+    "severity": "SEV2",
+    "duration_minutes": 70,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-023",
+    "service_id": "SVC-04",
+    "department": "payments",
+    "date": "2026-09-30",
+    "severity": "SEV2",
+    "duration_minutes": 52,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-024",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-10-23",
+    "severity": "SEV2",
+    "duration_minutes": 66,
+    "status": "closed",
+    "access_level": "confidential"
+  },
+  {
+    "incident_id": "INC-025",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-11-17",
+    "severity": "SEV4",
+    "duration_minutes": 4,
+    "status": "closed",
+    "access_level": "internal"
+  },
+  {
+    "incident_id": "INC-026",
+    "service_id": "SVC-01",
+    "department": "payments",
+    "date": "2026-11-09",
+    "severity": "SEV2",
+    "duration_minutes": 37,
+    "status": "closed",
+    "access_level": "internal"
+  }
+]
