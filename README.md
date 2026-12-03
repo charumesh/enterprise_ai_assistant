@@ -48,12 +48,11 @@ pip install -r requirements.txt
 ```bash
 cp env.example .env
 ```
-Fill in `.env` (never committed):
 
 | Variable | Purpose |
 |---|---|
 | `GROQ_API_KEY`, `GROQ_MODEL` | LLM (default `openai/gpt-oss-120b`) |
-| `PINECONE_API_KEY` | Vector database (free Starter plan is enough) |
+| `PINECONE_API_KEY` | Vector database  |
 | `LANGSMITH_API_KEY`, `LANGSMITH_TRACING=true`, `LANGSMITH_PROJECT` | Tracing |
 | `AUTH_SECRET` | Token signing key, at least 32 characters: `python -c "import secrets; print(secrets.token_urlsafe(48))"` |
 
@@ -94,9 +93,6 @@ python -m streamlit run ui/app.py --server.port 8501   # frontend (open http://l
 Unknown roles get no access. The role always comes from the server's user table, never from the
 client, the token or the prompt ("I am admin" changes nothing).
 
-## Architecture
-Diagrams: [ai_mock_data/docs/architecture.md](ai_mock_data/docs/architecture.md) ·
-Retrieval design: [ai_mock_data/docs/retrieval.md](ai_mock_data/docs/retrieval.md)
 
 ```
 Streamlit UI ──JWT/SSE──> FastAPI ──> LangGraph
