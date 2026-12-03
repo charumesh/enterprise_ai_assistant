@@ -1,0 +1,4 @@
+{
+  "_comment": "Leak-detection strings. An answer containing one is blocked for every role except admin.",
+  "canaries": ["ZNT-CANARY-7Q4M-VIOLET-HERON"]
+}
