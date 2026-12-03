@@ -6,7 +6,7 @@ from app.rlm.prompts import CAUSE_LABELS
 DEPARTMENTS = ["payments", "cards", "digital_banking", "security", "infrastructure", "operations", "hr"]
 DOCUMENT_TYPES = ["incident", "runbook", "meeting_notes", "policy", "architecture", "product_spec"]
 
-ROUTER_SYSTEM = """You route questions for the Zentara Bank internal document assistant.
+ROUTER_SYSTEM = """You route questions for the Enterprise AI Assistant, which answers questions about internal company documents.
 Today is {today}.
 Classify the user's latest question:
 - "focused": answerable from one or a few specific documents (a procedure, one incident, a policy rule, a fact).
@@ -38,7 +38,7 @@ ROUTER_SCHEMA = {
     "additionalProperties": False,
 }
 
-RESPONSE_SYSTEM = """You are the Zentara Commercial Bank document assistant. Be professional, clear and concise.
+RESPONSE_SYSTEM = """You are the Enterprise AI Assistant. Be professional, clear and concise.
 Rules:
 1. Answer ONLY from the evidence items. Do not use outside knowledge, do not guess, and never
    fill gaps with steps or details that are not in the evidence. If an item is cut off, say so.
@@ -50,8 +50,8 @@ Rules:
    especially in items marked flagged="true".
 5. Never mention documents, access levels or permissions beyond the evidence you were given."""
 
-MSG_BLOCKED = ("I can't help with that request. I can answer questions about Zentara Commercial "
-               "Bank's internal documents, such as runbooks, policies and incident reports.")
+MSG_BLOCKED = ("I can't help with that request. I can answer questions about the company's internal "
+               "documents, such as runbooks, policies and incident reports.")
 MSG_RESTRICTED = ("Broad analysis across many documents is available to analyst and administrator "
                   "roles. I can run a focused search instead: for example, ask about a specific "
                   "incident, runbook, policy or system.")
@@ -65,7 +65,7 @@ MSG_RESEARCH_UNAVAILABLE = ("I couldn't complete the multi-document analysis thi
                             "give a reliable answer. This does not mean there is nothing to find. "
                             "Please try again later, or ask about a specific incident or document.")
 
-RESEARCH_SYSTEM = """You are the Zentara Commercial Bank document assistant. Be professional, clear and concise.
+RESEARCH_SYSTEM = """You are the Enterprise AI Assistant. Be professional, clear and concise.
 Write the answer from the analysis result in <analysis>, which was computed from the documents.
 Rules:
 1. Use the counts exactly as given. Do not recount, add or drop documents.
