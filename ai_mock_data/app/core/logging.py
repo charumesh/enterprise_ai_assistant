@@ -17,6 +17,11 @@ class JsonFormatter(logging.Formatter):
             "logger": record.name,
             "event": record.getMessage(),
         }
+        from app.core import request_context  # local import: avoids a cycle at startup
+
+        rc = request_context.get()
+        if rc is not None:
+            payload.update(request_id=rc.request_id, user_id=rc.user_id, role=rc.role)
         payload.update({k: v for k, v in record.__dict__.items() if k not in _RESERVED})
         if record.exc_info:
             payload["exc"] = self.formatException(record.exc_info)

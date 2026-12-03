@@ -30,10 +30,16 @@ Unknown role means an empty set: no Pinecone call is made. Results are re-checke
 search (defence in depth). The SQLite catalog uses the same filter builder.
 
 ## Chunking and ingestion
-Split on `##` headings; text before the first heading becomes "Overview". Sections over
-`CHUNK_MAX_WORDS` (300) are packed by paragraph with a 40-word overlap (no section in the
-current corpus needs it). Chunk text is prefixed with `title | section` to give the
-embedding context. Ids are `<doc_id>#<section>-<part>`: stable across runs.
+Split on `##` headings; text before the first heading becomes "Overview". A section is attached
+to the previous chunk when either is small (< 60 words) and the result stays within
+`CHUNK_MAX_WORDS` (300); the chunk's section label lists all merged names ("Steps / Rollback").
+Sections over 300 words are packed by paragraph with a 40-word overlap. Chunk text is prefixed
+with `title | section` to give the embedding context. Ids are `<doc_id>#<group>-<part>`: stable
+across runs. Result: 241 chunks, about 150 words on average.
+
+Why merge: with one chunk per heading (609 chunks, avg 58 words), one-line sections such as
+"Review: Owner: ..." matched queries almost only on the title prefix and pushed the runbook's
+actual "Steps" section out of the top results. Found in the step 3 end-to-end test.
 
 `python -m scripts.ingest` upserts every chunk, then deletes ids in the namespace that are not in
 the new set, then syncs the catalog. Re-running produces no duplicates and no stale chunks.

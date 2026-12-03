@@ -82,9 +82,40 @@ def split_long_text(text: str, max_words: int, overlap: int) -> list[str]:
     return [" ".join(p) for p in pieces if p]
 
 
-def chunk_document(meta: DocumentMeta, body: str, max_words: int, overlap: int) -> list[Chunk]:
+def merge_small_sections(
+    sections: list[tuple[str, str]], small_words: int, max_words: int
+) -> list[tuple[str, str]]:
+    """Attach a section to the previous chunk when either is small and the result still fits.
+
+    Tiny chunks (one-line "Owner:" sections) match a query mostly on the title prefix and
+    crowd out the sections with substance. Substantial sections keep their own chunk, and
+    section names are kept ("A / B") for citations.
+    """
+    def words(group: list[tuple[str, str]]) -> int:
+        return sum(len(text.split()) for _, text in group)
+
+    groups: list[list[tuple[str, str]]] = []
+    for section in sections:
+        size = len(section[1].split())
+        if (groups and (size < small_words or words(groups[-1]) < small_words)
+                and words(groups[-1]) + size <= max_words):
+            groups[-1].append(section)
+        else:
+            groups.append([section])
+
+    def render(group: list[tuple[str, str]]) -> tuple[str, str]:
+        if len(group) == 1:
+            return group[0]
+        return " / ".join(n for n, _ in group), "\n\n".join(f"{n}:\n{t}" for n, t in group)
+
+    return [render(g) for g in groups]
+
+
+def chunk_document(meta: DocumentMeta, body: str, max_words: int, overlap: int,
+                   small_words: int = 60) -> list[Chunk]:
     chunks: list[Chunk] = []
-    for sec_idx, (section, text) in enumerate(split_sections(body)):
+    sections = merge_small_sections(split_sections(body), small_words, max_words)
+    for sec_idx, (section, text) in enumerate(sections):
         for part, piece in enumerate(split_long_text(text, max_words, overlap)):
             chunks.append(Chunk(
                 chunk_id=f"{meta.doc_id}#{sec_idx:02d}-{part}",
